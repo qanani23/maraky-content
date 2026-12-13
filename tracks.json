@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-13T11:42:16Z",
+  "baseUrl": "https://github.com/qanani23/maraky-content/releases/download",
+  "rawBaseUrl": "https://raw.githubusercontent.com/qanani23/maraky-content/main",
+  "artists": [
+    {
+      "id": "bereket-tesfaye",
+      "name": "Bereket Tesfaye",
+      "aliases": [
+        "በረከት ተስፋዬ"
+      ],
+      "bio": "",
+      "color": "#FF4D00",
+      "avatar": "artists/bereket-tesfaye.jpg"
+    }
+  ],
+  "categories": [
+    {
+      "id": "heartfelt",
+      "type": "mood",
+      "labels": {
+        "en": "Heartfelt"
+      },
+      "color": "#FF4D00",
+      "order": 1
+    }
+  ],
+  "tracks": [
+    {
+      "id": "0001",
+      "title": "Hulun Kedimealehu",
+      "artistIds": [
+        "bereket-tesfaye"
+      ],
+      "album": null,
+      "moods": [
+        "heartfelt"
+      ],
+      "themes": [],
+      "languages": [],
+      "durationMs": 449959,
+      "releaseTag": "v1.0-batch1",
+      "sizeBytes": 7199346,
+      "hasLyrics": true,
+      "dateAdded": "2026-12-13"
+    },
+    {
+      "id": "0002",
+      "title": "Sisemaw",
+      "artistIds": [
+        "bereket-tesfaye"
+      ],
+      "album": null,
+      "moods": [
+        "heartfelt"
+      ],
+      "themes": [],
+      "languages": [],
+      "durationMs": 397976,
+      "releaseTag": "v1.0-batch1",
+      "sizeBytes": 6371832,
+      "hasLyrics": true,
+      "dateAdded": "2026-12-13"
+    },
+    {
+      "id": "0003",
+      "title": "Baleweletayie",
+      "artistIds": [
+        "bereket-tesfaye"
+      ],
+      "album": null,
+      "moods": [
+        "heartfelt"
+      ],
+      "themes": [],
+      "languages": [],
+      "durationMs": 400248,
+      "releaseTag": "v1.0-batch1",
+      "sizeBytes": 6408194,
+      "hasLyrics": true,
+      "dateAdded": "2026-12-13"
+    }
+  ]
+}
